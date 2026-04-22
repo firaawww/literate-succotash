@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Pertanyaan Untukmu</title>
+<style>
+    body {
+        background-color: black;
+        color: white;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        margin-top: 100px;
+    }
+
+    h1 {
+        color: pink;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        margin: 10px;
+        cursor: pointer;
+        border-radius: 10px;
+    }
+
+    #yes {
+        background-color: pink;
+        color: black;
+    }
+
+    #no {
+        background-color: #222;
+        color: pink;
+    }
+
+    #message {
+        margin-top: 30px;
+        font-size: 20px;
+    }
+</style>
+</head>
+<body>
+
+<h1>Apakah kamu punya perasaan yang sama denganku? 💕</h1>
+
+<button id="yes" onclick="jawabYes()">Yes</button>
+<button id="no" onclick="jawabNo()">No</button>
+
+<div id="message"></div>
+
+<script>
+function jawabYes() {
+    document.getElementById("message").innerHTML = "Aku senang banget 💖";
+}
+
+function jawabNo() {
+    document.getElementById("message").innerHTML = "Tidak apa-apa, tetap teman ya 😊";
+}
+</script>
+
+</body>
+</html>
